@@ -1,8 +1,8 @@
-## Basic Structure of an HTML WebPage
+# Basic Structure of an HTML WebPage
 
-### Tag
+## Tag
 
-  *Doctype*
+### Doctype
   Tell the Doctype of a webpage. Chrome, Fire or just a Simple HTML. e.g <!doctype html> 
 
-  *HTML*
+### HTML
