@@ -10,11 +10,13 @@
 >  e.g `<html> ; </html>`
 
 ### `<Title>`
-  Shows the tag name of the webpage. 
+  Shows the tag name of the webpage.
+ 
   e.g `<title> {--} </title>`
 
 ### `<meta>`
   Character set or Width, Height Set.
+
   e.g 
 ```
     <meta charset="utf-8" />
