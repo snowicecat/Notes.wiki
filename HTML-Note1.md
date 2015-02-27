@@ -59,6 +59,9 @@ How to eliminate that line? The good way is to use **`<br />`** to enter to a ne
 
 e.g `<p>--text you want<br />to write--</p>`
 
+###`<hr />`
+Create a line to separate paragraphs.
+
 ###`<a href="link">`
 The `<a>` means here is a link. 
 
