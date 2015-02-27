@@ -60,7 +60,7 @@ e.g `<p>--text you want to write--</p>`
 ###`<a href="link">`
 The `<a>` means here is a link. 
 
-e.g `<a href="www.baidu.com">Visit Baidu!</a>
+e.g `<a href="www.baidu.com">Visit Baidu!</a>`
 
 ###Index.html
 **Index.html** is a special file name, which represents the home/main page of a website.
