@@ -18,3 +18,18 @@ e.g `<u>I am underlined</u>`<u>I am underlined</u>
 Delete the line. 
 
 e.g `<strike>I am deleted</strike>`<strike>I am deleted</strike>
+
+###Unordered List
+Make an list to show some data or things need to do. 
+
+e.g 
+```
+<ul>
+    <li>Pizza</li>
+    <li>Rice</li>
+</ul>
+```
+<ul>
+    <li>Pizza</li>
+    <li>Rice</li>
+</ul>
