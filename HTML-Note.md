@@ -50,10 +50,12 @@ The `<div>` tag defines a division or a section in an HTML document.
 The `<div>` tag is used to group block-elements to format them with CSS. 
 
 ###`<h1>, <h2>, <h3>`
-The different Headings styles. Bold and Large Contents.
+The different Headings styles. Bold and Large Contents. Only have 1~6 different heading size. 
 
 ###`<p>` 
-This means we start to write a paragraph.
+This means we start to write a paragraph. HTML ignores all spaces and line feeds in codes. So `<p>` is used to format the different lines. But between 2 paragraph, there is an empty line.
+
+How to eliminate that line? The good way is to use **`<br />`** to enter to a new line directly. 
 
 e.g `<p>--text you want to write--</p>`
 
