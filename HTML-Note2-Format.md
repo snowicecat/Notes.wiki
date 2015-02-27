@@ -20,7 +20,7 @@ Delete the line.
 e.g `<strike>I am deleted</strike>`<strike>I am deleted</strike>
 
 ###Unordered List
-Make an list to show some data or things need to do. 
+Make an list without order the items, used to show some data or things need to do. 
 
 e.g 
 ```
@@ -33,3 +33,18 @@ e.g
     <li>Pizza</li>
     <li>Rice</li>
 </ul>
+
+###Ordered List
+Make an list with ordered numbers, used to show some data or things need to do. 
+
+e.g 
+```
+<ol>
+    <li>Pizza</li>
+    <li>Rice</li>
+</ol>
+```
+<ol>
+    <li>Pizza</li>
+    <li>Rice</li>
+</ol>
