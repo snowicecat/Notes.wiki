@@ -57,7 +57,7 @@ This means we start to write a paragraph. HTML ignores all spaces and line feeds
 
 How to eliminate that line? The good way is to use **`<br />`** to enter to a new line directly. 
 
-e.g `<p>--text you want to write--</p>`
+e.g `<p>--text you want<br />to write--</p>`
 
 ###`<a href="link">`
 The `<a>` means here is a link. 
