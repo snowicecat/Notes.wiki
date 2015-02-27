@@ -39,7 +39,7 @@ The `<style>` tag is used to define style information for an HTML document.
 
 Inside the `<style>` element you specify how HTML elements should render in a browser.
 
-Each HTML document can contain multiple <style> tags.
+Each HTML document can contain multiple `<style>` tags.
 
 ###`<body>`
 The `<body>` tag is the main tag of a website page.
