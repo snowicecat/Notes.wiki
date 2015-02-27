@@ -20,9 +20,9 @@ e.g `<html> ; </html>`
 ### `<meta>`
 Metadata is data (information) about data.
 
-The <meta> tag provides metadata about the HTML document. Metadata will not be displayed on the page, but will be machine parsable.
+The <meta> tag provides metadata about the HTML document. Metadata will not be displayed on the page, but will be **machine parsable**.
 
-Meta elements are typically used to specify page description, keywords, author of the document, last modified, and other metadata.
+Meta elements are typically used to **specify** page description, keywords, author of the document, last modified, and other metadata.
 
 The metadata can be used by browsers (how to display content or reload page), search engines (keywords), or other web services.
 
@@ -34,7 +34,37 @@ The metadata can be used by browsers (how to display content or reload page), se
 <meta name="author" content="Hege Refsnes">
 ```
 
-    <style type="text/css">
+###`<style>`
+The <style> tag is used to define style information for an HTML document.
+
+Inside the <style> element you specify how HTML elements should render in a browser.
+
+Each HTML document can contain multiple <style> tags.
+
+###`<body>`
+The <body> tag is the main tag of a website page.
+
+###`<div>`
+The <div> tag defines a division or a section in an HTML document.
+
+The <div> tag is used to group block-elements to format them with CSS. 
+
+###`<h1>, <h2>, <h3>`
+The different Headings styles. Bold and Large Contents.
+
+###`<p>` 
+This means we start to write a paragraph.
+
+e.g `<p>--text you want to write--</p>`
+
+###`<a href="link">`
+The <a> means here is a link. 
+
+e.g `<a href="www.baidu.com">Visit Baidu!</a>
+
+###Index.html
+**Index.html** is a special file name, which represents the home/main page of a website.
+
 
 
 
