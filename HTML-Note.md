@@ -35,19 +35,19 @@ The metadata can be used by browsers (how to display content or reload page), se
 ```
 
 ###`<style>`
-The <style> tag is used to define style information for an HTML document.
+The `<style>` tag is used to define style information for an HTML document.
 
-Inside the <style> element you specify how HTML elements should render in a browser.
+Inside the `<style>` element you specify how HTML elements should render in a browser.
 
 Each HTML document can contain multiple <style> tags.
 
 ###`<body>`
-The <body> tag is the main tag of a website page.
+The `<body>` tag is the main tag of a website page.
 
 ###`<div>`
-The <div> tag defines a division or a section in an HTML document.
+The `<div>` tag defines a division or a section in an HTML document.
 
-The <div> tag is used to group block-elements to format them with CSS. 
+The `<div>` tag is used to group block-elements to format them with CSS. 
 
 ###`<h1>, <h2>, <h3>`
 The different Headings styles. Bold and Large Contents.
@@ -58,7 +58,7 @@ This means we start to write a paragraph.
 e.g `<p>--text you want to write--</p>`
 
 ###`<a href="link">`
-The <a> means here is a link. 
+The `<a>` means here is a link. 
 
 e.g `<a href="www.baidu.com">Visit Baidu!</a>
 
