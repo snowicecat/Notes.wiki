@@ -7,6 +7,9 @@ Everything inside form becomes a kind of text, option, selections or even like d
 #### `<input>`
 e.g `<input type="[typename]" name="[name]" ... />`
 
+<ls>
+
+<\ls>
 
 ```
 	<form>
