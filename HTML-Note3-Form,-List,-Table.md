@@ -2,13 +2,16 @@
 
 `<form>` and `<\form>` represents the beginning and the end.
 
-> Everything inside form becomes a kind of text, option, selections or even like dialog box. <br /> 
+Everything inside form becomes a kind of text, option, selections or even like dialog box. <br /> 
+
+#### `<input>`
+e.g `<input type="[typename]" name="[name]" ... />`
 
 
 ```
 	<form>
 	
-		<input type="text" value="example" name="text1">
+		<input type="text" value="example" name="text1"/>
 		<input type="text" placeholder="type here" name="text2"/>
 		<input type="email" placeholder="type email here" name="email"/>
 		<br />
