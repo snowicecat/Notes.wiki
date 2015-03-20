@@ -10,7 +10,12 @@ e.g `<input type="[typename]" name="[name]" ... />`
 *Typename*
 <ul>
     <li>**text** (include value/placeholder)</li>
-<\>
+    <li>**password** (include value/placeholder)</li>
+    <li>**email** (only can text email form content in the dialog, include value/placeholder)</li>
+    <li>**radio** (single checkbox)</li>
+    <li>**checkbox** (multiple checkbox)</li>
+    <li>**submit** (submit button, include value)</li>
+    <li>**number** (include value/placeholder, min, max, step)</li>
 
 ```
 	<form>
