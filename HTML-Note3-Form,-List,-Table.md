@@ -2,6 +2,8 @@
 
 `<form>` and `<\form>` represents the beginning and the end.
 
+> Everything inside form becomes a kind of text, option, selections or even like dialog box. <br /> 
+
 
 ```
 	<form>
