@@ -7,9 +7,10 @@ Everything inside form becomes a kind of text, option, selections or even like d
 #### `<input>`
 e.g `<input type="[typename]" name="[name]" ... />`
 
+*Typename*
 <ul>
     <li>**text** (include value/placeholder)</li>
-<\ul>
+<\>
 
 ```
 	<form>
