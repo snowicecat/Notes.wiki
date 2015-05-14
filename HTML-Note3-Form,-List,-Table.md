@@ -63,4 +63,4 @@ If wanna add Link to the HTML, use `<a href="http://www.baidu.com">Baidu</a>`
 
 Usually, this tag is enclosed with `<p><a href="http://www.baidu.com">Baidu</a></p>`
 
-<em>Link to a Part of this Page</em>
+####<em>Link to a Part of this Page:</em>
