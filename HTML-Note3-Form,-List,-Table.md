@@ -53,3 +53,13 @@ e.g `<input type="[typename]" name="[name]" ... />`
 		<input type="submit" value="Click Me to Submit!" />
 	</form>
 ```
+
+PS:action中的属性指向你的servlet控制器，就是你的web.xml中配置的servlet-mapping中配置的<url-mapping>/LoginServlet</url-mapping>通过servlet-name关联到你上面配置的servlet-class指向的class类，页面上直接写LoingServlet就可以了，不用加../
+`<form action="">`
+
+###  Link
+
+If wanna add Link to the HTML, use `<a href="http://www.baidu.com">Baidu</a>`
+
+Usually, this tag is enclosed with `<p><a href="http://www.baidu.com">Baidu</a></p>`
+
