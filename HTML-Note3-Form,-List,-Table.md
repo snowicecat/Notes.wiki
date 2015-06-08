@@ -64,3 +64,13 @@ If wanna add Link to the HTML, use `<a href="http://www.baidu.com">Baidu</a>`
 Usually, this tag is enclosed with `<p><a href="http://www.baidu.com">Baidu</a></p>`
 
 ####<em>Link to a Part of this Page:</em>
+```
+<a name ="top" />
+...
+...
+...
+<a href="#top"> Take me to the top of this page </a>
+<input type="button" onclick="window.location.href('')" />Button
+```
+
+### Table
